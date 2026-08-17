@@ -113,6 +113,6 @@
 
 ## Source Files
 
-All data sourced from: `C:\Users\jose_\.openclaw\workspace\star-atlas-lore\canon\species\`
+All data sourced from: `canon/species/`
 
 - `human.md` · `mierese.md` · `sogmian.md` · `punaab.md` · `photoli.md` · `ustur.md` · `tufa.md`

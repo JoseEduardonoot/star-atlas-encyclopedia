@@ -141,7 +141,7 @@
 
 ## Source Files
 
-All data sourced from: `C:\Users\jose_\.openclaw\workspace\star-atlas-lore\canon\`
+All data sourced from: `canon/`
 
 - Species: `species/*.md` (7 files)
 - Sectors: `geography/sectors/*.md` (27 files)

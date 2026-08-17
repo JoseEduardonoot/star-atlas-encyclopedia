@@ -1,7 +1,7 @@
 # Star Atlas Canon — Consistency Audit Report
 
 **Date**: Feb 11, 2026
-**Scope**: All 46 canon files in `star-atlas-lore/canon/`
+**Scope**: All 46 canon files in `canon/`
 **Auditor**: Archon (AI Lorekeeper)
 
 ---

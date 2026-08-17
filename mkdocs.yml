@@ -1,8 +1,8 @@
 site_name: Star Atlas Lore Wiki
 site_description: Official Star Atlas Lore Encyclopedia — factions, species, history, and more (Alpha)
-site_url: https://joseeduardonoot.github.io/star-atlas-lore/
-repo_url: https://github.com/JoseEduardonoot/star-atlas-lore
-repo_name: star-atlas-lore
+site_url: https://joseeduardonoot.github.io/star-atlas-encyclopedia/
+repo_url: https://github.com/JoseEduardonoot/star-atlas-encyclopedia
+repo_name: star-atlas-encyclopedia
 
 theme:
   name: material
@@ -62,7 +62,7 @@ plugins:
 extra:
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/JoseEduardonoot/star-atlas-lore
+      link: https://github.com/JoseEduardonoot/star-atlas-encyclopedia
   generator: false
 
 copyright: >
